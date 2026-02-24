@@ -1,0 +1,248 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <ImageView
+        android:id="@+id/roomBackground"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/bedroom" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="space_between">
+
+            <TextView
+                android:id="@+id/coinText"
+                android:text="Coins: 100"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#5A4A42"/>
+
+            <TextView
+                android:id="@+id/streakText"
+                android:text="Streak: 3"
+                android:textSize="16sp"
+                android:textColor="#6A5ACD"/>
+        </LinearLayout>
+
+
+        <ImageView
+            android:id="@+id/petImage"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="90dp"
+            android:layout_marginBottom="20dp"
+            android:src="@drawable/dog"/>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="4"
+            android:layout_marginBottom="8dp"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/foodButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="FOOD"
+                android:textSize="14sp"
+                android:paddingVertical="8dp"
+                android:layout_marginEnd="4dp"/>
+
+            <Button
+                android:id="@+id/drinkButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="DRINK"
+                android:textSize="14sp"
+                android:paddingVertical="8dp"
+                android:layout_marginEnd="4dp"/>
+
+            <Button
+                android:id="@+id/bathroomButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="BATHROOM"
+                android:textSize="14sp"
+                android:paddingVertical="8dp"
+                android:layout_marginEnd="4dp"/>
+
+            <Button
+                android:id="@+id/snacksButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="SNACKS"
+                android:textSize="14sp"
+                android:paddingVertical="8dp"/>
+        </LinearLayout>
+
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:paddingTop="8dp">
+
+            <LinearLayout
+                android:id="@+id/optionsContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+
+                <LinearLayout
+                    android:id="@+id/foodOptions"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone"
+                    android:padding="8dp">
+
+                    <Button android:text="Kibble"/>
+                    <Button android:text="Salad"/>
+                    <Button android:text="Salmon"/>
+                    <Button android:text="Steak"/>
+                    <Button android:text="Sushi"/>
+                    <Button android:text="Pizza"/>
+                    <Button android:text="Burger"/>
+                    <Button android:text="Mac & Cheese"/>
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:id="@+id/drinkOptions"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone"
+                    android:padding="8dp">
+
+                    <Button android:text="Water"/>
+                    <Button android:text="Juice"/>
+                    <Button android:text="Milk"/>
+                    <Button android:text="Soda"/>
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:id="@+id/bathroomOptions"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone"
+                    android:padding="8dp">
+
+                    <Button android:text="Potty"/>
+                    <Button android:text="Wash Hands"/>
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:id="@+id/snacksOptions"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone"
+                    android:padding="8dp">
+
+                    <Button android:text="Chips"/>
+                    <Button android:text="Cookies"/>
+                    <Button android:text="Fruit"/>
+                    <Button android:text="Candy"/>
+                </LinearLayout>
+
+            </LinearLayout>
+        </ScrollView>
+
+    </LinearLayout>
+</FrameLayout>
+
+
+    </LinearLayout>
+        </ScrollView>
+
+    </LinearLayout>
+</FrameLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="2"
+                android:layout_marginBottom="8dp">
+
+                <Button
+                    android:id="@+id/foodButton"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="FOOD"/>
+
+                <Button
+                    android:id="@+id/drinkButton"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="DRINK"/>
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:id="@+id/foodOptions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone"
+                android:padding="8dp">
+
+                <Button android:text="Kibble"/>
+                <Button android:text="Salad"/>
+                <Button android:text="Salmon"/>
+                <Button android:text="Steak"/>
+                <Button android:text="Sushi"/>
+                <Button android:text="Pizza"/>
+                <Button android:text="Burger"/>
+                <Button android:text="Mac & Cheese"/>
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:id="@+id/drinkOptions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone"
+                android:padding="8dp">
+
+                <Button android:text="Water"/>
+                <Button android:text="Juice"/>
+                <Button android:text="Milk"/>
+                <Button android:text="Soda"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+</FrameLayout>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_coins"
+        android:icon="@drawable/ic_coins"
+        android:title="Coins" />
+
+    <item
+        android:id="@+id/navigation_breathing"
+        android:icon="@drawable/ic_breathing"
+        android:title="Breathing" />
+
+    <!-- Middle Item -->
+    <item
+        android:id="@+id/navigation_pet"
+        android:icon="@drawable/ic_pet"
+        android:title="Pet" />
+
+    <item
+        android:id="@+id/navigation_music"
+        android:icon="@drawable/ic_music"
+        android:title="Music" />
+
+    <item
+        android:id="@+id/navigation_games"
+        android:icon="@drawable/ic_games"
+        android:title="Games" />
+
+</menu>
